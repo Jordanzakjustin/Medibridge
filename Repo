@@ -1,0 +1,3 @@
+mkdir -p ~/DevProjects/MediBridge
+cd ~/DevProjects/MediBridge
+git clone https://github.com/MediBridgehq/demo-repository.git
